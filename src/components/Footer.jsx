@@ -39,7 +39,7 @@ export default function Footer({ onLegalNav }) {
               53, Near Adarsh Enclave, Semra, Ayodhya Road,<br />
               Chinhat, Lucknow, Uttar Pradesh 226028
             </p>
-            <p style={{ marginTop: 4, opacity: 0.45 }}>GSTIN: [add before launch]</p>
+            <p style={{ marginTop: 4, opacity: 0.75 }}>GSTIN: 09CWZPA6936J1ZP</p>
           </div>
 
           {/* Navigate */}

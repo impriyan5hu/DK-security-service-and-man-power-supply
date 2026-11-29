@@ -12,8 +12,8 @@ export default function Hero() {
       {/* Background photograph */}
       <div className="hero-photo-wrap">
         <img
-          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80"
-          alt="Premium corporate building at dusk — representing D.K. Security Service"
+          src="https://images.pexels.com/photos/31594272/pexels-photo-31594272.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          alt="Uniformed security guard on duty at a modern building entrance"
           loading="eager"
           onError={onImgError}
         />

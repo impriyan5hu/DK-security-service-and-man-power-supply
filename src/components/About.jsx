@@ -45,8 +45,8 @@ export default function About() {
           <div className="about-image-wrapper rv">
             <img
               className="about-photo"
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80"
-              alt="Professional D.K. Security Service team — disciplined and ready"
+              src="https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1000&q=80"
+              alt="D.K. Security Service — disciplined security and surveillance operations"
               loading="lazy"
               onError={onImgError}
             />
