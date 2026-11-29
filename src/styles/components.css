@@ -22,6 +22,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 24px;
   height: 72px;
 }
 
@@ -66,7 +67,7 @@
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 0;
+  gap: 28px;
 }
 
 /* Desktop links — hidden on mobile */
@@ -75,7 +76,7 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 36px;
+  gap: 28px;
 }
 
 .nav-links a {
@@ -84,6 +85,7 @@
   text-decoration: none;
   color: rgba(255,255,255,0.85);
   letter-spacing: 0.01em;
+  white-space: nowrap;
   transition: color 0.2s;
   position: relative;
 }
@@ -108,13 +110,13 @@
   font-weight: 500;
   text-decoration: none;
   color: rgba(255,255,255,0.8);
-  margin-right: 24px;
+  white-space: nowrap;
   transition: color 0.2s;
 }
 .nav-phone:hover { color: var(--gold); }
 .nav-phone svg { width: 16px; height: 16px; }
 
-.nav-cta { display: none; }
+.nav-cta { display: none; white-space: nowrap; }
 
 .menu-btn {
   background: none;
@@ -173,8 +175,13 @@
   .menu-btn,
   .mobile-panel { display: none !important; }
   .nav-links  { display: flex; }
-  .nav-phone  { display: flex; }
   .nav-cta    { display: inline-flex; }
+}
+
+@media (min-width: 1080px) {
+  .nav-links  { gap: 36px; }
+  .nav-right  { gap: 32px; }
+  .nav-phone  { display: flex; }
 }
 
 /* ===================== HERO ===================== */
