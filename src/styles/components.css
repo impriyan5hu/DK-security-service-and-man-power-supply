@@ -895,10 +895,27 @@ select[aria-invalid="true"] { border-color: #c0392b; }
 .footer-brand .footer-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   text-decoration: none;
   color: #fff;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
+}
+.footer-logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--gold);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.footer-brand-name {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #fff;
 }
 .footer-brand p {
   font-size: 0.88rem;

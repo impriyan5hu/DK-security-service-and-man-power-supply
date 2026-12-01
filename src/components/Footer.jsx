@@ -23,16 +23,12 @@ export default function Footer({ onLegalNav }) {
         <div className="footer-grid">
           {/* Brand */}
           <div className="footer-brand">
-            <a className="footer-logo" href="#home" aria-label="D.K. Security Service, home">
-              <span style={{
-                width: 38, height: 38, borderRadius: 9, background: 'var(--gold)',
-                color: 'var(--navy)', display: 'grid', placeItems: 'center', flex: 'none',
-              }}>
+            <a className="footer-logo" href="#home" aria-label="D.K. Security Service & Manpower Supply, home">
+              <span className="footer-logo-mark">
                 <ShieldMark />
               </span>
-              <span>
-                <strong style={{ display: 'block', fontSize: '0.95rem', fontWeight: 800, letterSpacing: '-0.01em' }}>D.K. Security Service</strong>
-                <small style={{ fontSize: '0.6rem', letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.6, fontWeight: 500 }}>&amp; Manpower Supply</small>
+              <span className="footer-brand-name">
+                D.K. Security Service &amp; Manpower Supply
               </span>
             </a>
             <p>
